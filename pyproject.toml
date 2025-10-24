@@ -1,0 +1,16 @@
+[project]
+name = "capture-analysis"
+version = "0.1.0"
+description = "PCAPNG analyzer with PyQt5 and pyqtgraph"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "PyQt5==5.15.11",
+  # Windows needs a compatible Qt5 wheel; 5.15.2 provides win_amd64
+  "PyQt5-Qt5==5.15.2; platform_system == 'Windows'",
+  "PyQt5-sip>=12.15",
+  "pyqtgraph>=0.13",
+]
+
+[tool.uv]
+dev-dependencies = []
